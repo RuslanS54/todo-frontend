@@ -1,5 +1,22 @@
-# Vue 3 + Vite
+# To-Do Frontend (Vue 3)
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Простой интерфейс на Vue 3 для тестирования To-Do API через AJAX (Axios). Позволяет создавать, обновлять, удалять задачи и просматривать ответы API.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+---
+
+## Features
+- Просмотр списка задач
+- Создание задачи
+- Редактирование задачи
+- Удаление задачи
+- Просмотр ответа последнего запроса (для удобной отладки)
+- Настройка API URL через `.env`
+
+---
+
+## Tech stack
+- Vue 3
+- Vite
+- Axios
+- Node.js
+
